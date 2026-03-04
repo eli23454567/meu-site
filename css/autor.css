@@ -1,0 +1,57 @@
+header{
+    background-image: url(../imagem/ei.jpg);
+    min-height: 500px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* nav fallback */
+nav a{
+    text-decoration: none;
+    border: 1px solid white;
+    padding: 8px 15px;
+    color: white;
+    margin: 0 8px;
+}
+
+nav li{
+    list-style-type: none;
+}
+
+header h1{
+    text-align: center;
+    color: white;
+    text-transform: uppercase;
+    margin-top: 120px;
+    font-size: 40px;
+}
+
+header p{
+    text-align: center;
+    color: white;
+    text-transform: uppercase;
+    background: rgba(8, .8, 8, .5);
+    margin: 0 auto;
+    max-width: 90%;
+    padding: 30px 15px;
+    border-bottom: 5px solid yellow;
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+        margin-top: 80px;
+    }
+
+    header p {
+        margin: 1rem auto;
+        padding: 1rem;
+    }
+
+    nav a {
+        margin: 5px 0;
+        display: block;
+    }
+}
